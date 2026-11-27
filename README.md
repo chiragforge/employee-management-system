@@ -23,9 +23,6 @@ Create `server/.env` with the values for your environment:
 PORT=5000
 MONGO_URI=mongodb://127.0.0.1:27017/ems
 ```
-
-`MONGO_URI` must be a MongoDB connection string that the backend can access. Keep credentials and other secrets in local environment files; `.env` files are ignored by Git. The example URI above is for a local MongoDB instance and is not a real credential.
-
 ## Run the backend
 
 In a terminal:
